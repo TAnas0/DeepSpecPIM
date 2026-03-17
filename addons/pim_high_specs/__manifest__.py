@@ -1,0 +1,15 @@
+{
+    "name": "PIM High-Specs",
+    "summary": (
+        ""
+    ),
+    "version": "0.1",
+    "license": "OPL-1",
+    "depends": ["base", "stock", "website_sale", "repair", "maintenance"],
+    "data": [
+    ],
+    "demo": [
+    ],
+    "installable": True,
+    "application": True
+}
