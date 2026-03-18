@@ -7,6 +7,8 @@
     "license": "OPL-1",
     "depends": ["base", "stock", "website_sale", "repair", "maintenance"],
     "data": [
+        "security/ir.model.access.csv",
+        "data/sample_data.xml",
     ],
     "demo": [
     ],
