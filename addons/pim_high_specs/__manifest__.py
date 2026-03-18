@@ -9,6 +9,8 @@
     "data": [
         "security/ir.model.access.csv",
         "data/sample_data.xml",
+        "views/pim_views.xml",
+        "views/product_template_views.xml",
     ],
     "demo": [
     ],

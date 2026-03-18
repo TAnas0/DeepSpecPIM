@@ -1,0 +1,55 @@
+<odoo>
+    <record id="view_pim_attribute_list" model="ir.ui.view">
+        <field name="name">pim.attribute.list</field>
+        <field name="model">pim.attribute</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="value_type"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_pim_template_form" model="ir.ui.view">
+        <field name="name">pim.template.form</field>
+        <field name="model">pim.template</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name" placeholder="e.g. Surgical Laser Specs"/>
+                    </group>
+                    <notebook>
+                        <page string="Attributes" name="attributes">
+                            <field name="attribute_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="code"/>
+                                    <field name="value_type"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_pim_attribute" model="ir.actions.act_window">
+        <field name="name">Technical Attributes</field>
+        <field name="res_model">pim.attribute</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_pim_template" model="ir.actions.act_window">
+        <field name="name">PIM Templates</field>
+        <field name="res_model">pim.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_pim_root" name="PIM Engine" sequence="10" web_icon="base,static/description/icon.png"/>
+    <menuitem id="menu_pim_config" name="Configuration" parent="menu_pim_root" sequence="100"/>
+    <menuitem id="menu_pim_attribute" name="Attributes" parent="menu_pim_config" action="action_pim_attribute"/>
+    <menuitem id="menu_pim_template" name="Templates" parent="menu_pim_config" action="action_pim_template"/>
+</odoo>
