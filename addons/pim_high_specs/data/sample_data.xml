@@ -40,12 +40,12 @@
             <field name="categ_id" ref="product.product_category_all"/>
             <field name="list_price">85000.0</field>
             <field name="pim_template_id" ref="template_medical_laser"/>
-            <field name="technical_specs">{
-                "laser_type": "Holmium (Ho:YAG)",
-                "wavelength_nm": 2100.0,
-                "fda_class": "Class IV",
-                "power_v_ac": 230.0
-            }</field>
+            <field name="technical_specs" eval="{
+                'laser_type': 'Holmium (Ho:YAG)',
+                'wavelength_nm': 2100.0,
+                'fda_class': 'Class IV',
+                'power_v_ac': 230.0
+            }"/>
         </record>
 
         <record id="product_laser_beta" model="product.template">
@@ -54,12 +54,12 @@
             <field name="categ_id" ref="product.product_category_all"/>
             <field name="list_price">42000.0</field>
             <field name="pim_template_id" ref="template_medical_laser"/>
-            <field name="technical_specs">{
-                "laser_type": "Alexandrite / Nd:YAG",
-                "wavelength_nm": 755.0,
-                "fda_class": "Class IV",
-                "power_v_ac": 110.0
-            }</field>
+            <field name="technical_specs" eval="{
+                'laser_type': 'Alexandrite / Nd:YAG',
+                'wavelength_nm': 755.0,
+                'fda_class': 'Class IV',
+                'power_v_ac': 110.0
+            }"/>
         </record>
     </data>
 </odoo>
